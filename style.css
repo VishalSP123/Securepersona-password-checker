@@ -1,0 +1,202 @@
+/* ===== PAGE ===== */
+body{
+    margin:0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:#f4f6f9;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:0.3s;
+}
+
+/* ===== DARK MODE BODY ===== */
+.dark-mode{
+    background:#1e1e1e;
+}
+
+/* ===== DARK MODE BUTTON (TOP LEFT) ===== */
+#theme-toggle{
+    position:fixed;
+    top:20px;
+    left:20px;
+    padding:8px 12px;
+    border:none;
+    border-radius:8px;
+    background:white;
+    cursor:pointer;
+    font-size:16px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== CARD ===== */
+.container{
+    width:380px;
+    padding:35px;
+    border-radius:12px;
+    background:white;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    text-align:center;
+    transition:0.3s;
+}
+
+/* ===== DARK MODE CARD ===== */
+.dark-mode .container{
+    background:#2c2c2c;
+    color:white;
+}
+
+/* ===== TITLE ===== */
+h2{
+    margin-bottom:25px;
+    color:#333;
+    font-weight:600;
+}
+
+.dark-mode h2{
+    color:white;
+}
+
+/* ===== INPUT ===== */
+.input-box{
+    position:relative;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:15px;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#4a90e2;
+}
+
+/* ===== DARK MODE INPUT ===== */
+.dark-mode input{
+    background:#3a3a3a;
+    border-color:#555;
+    color:white;
+}
+
+/* ===== EYE ICON ===== */
+#toggle{
+    position:absolute;
+    right:12px;
+    top:14px;
+    cursor:pointer;
+    color:#777;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress{
+    margin-top:20px;
+    height:10px;
+    background:#eee;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.dark-mode .progress{
+    background:#444;
+}
+
+#progress-bar{
+    height:100%;
+    width:0%;
+    border-radius:20px;
+    transition:0.4s ease;
+}
+
+/* ===== LEGEND ===== */
+.legend{
+    margin-top:10px;
+    font-size:13px;
+    color:#666;
+}
+
+.dark-mode .legend{
+    color:#ccc;
+}
+
+.legend span{
+    display:inline-block;
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    margin:0 5px;
+}
+
+.weak{ background:#e74c3c; }
+.medium{ background:#f39c12; }
+.strong{ background:#2ecc71; }
+
+/* ===== TEXT ===== */
+#score-text{
+    font-size:16px;
+    margin-top:15px;
+    font-weight:600;
+    color:#333;
+}
+
+#crack-time{
+    font-size:14px;
+    color:#666;
+}
+
+.dark-mode #score-text,
+.dark-mode #crack-time,
+.dark-mode ul{
+    color:#ddd;
+}
+
+/* ===== SUGGESTIONS ===== */
+ul{
+    text-align:left;
+    margin-top:15px;
+    padding-left:18px;
+    font-size:14px;
+    color:#555;
+}
+
+li{
+    margin-bottom:6px;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:450px){
+    .container{
+        width:90%;
+        padding:25px;
+    }
+}
+/* ===== DARK THEME ===== */
+
+body.dark {
+    background: #121212;
+    color: #e4e4e4;
+}
+
+body.dark .container {
+    background: #1e1e1e;
+    box-shadow: none;
+}
+
+body.dark input {
+    background: #2a2a2a;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+body.dark .progress {
+    background: #333;
+}
+
+body.dark #theme-toggle {
+    background: #2a2a2a;
+    color: white;
+}
